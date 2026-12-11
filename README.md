@@ -1,8 +1,14 @@
 # FINE INC. 회사 홈페이지
 
-공개 홈페이지: https://leechung0214-afk.github.io/fineinc-website/
+공개 홈페이지: https://fineinc.net/
 
 이 저장소의 `main` 브랜치를 기존 GitHub Pages로 배포합니다. 새 저장소나 별도 호스팅을 만들 필요가 없습니다. 2026-11-07 보완 작업의 기존 공개 자료 기준은 행사 47건·사진 122장입니다. 실제 화면의 건수는 로딩에 성공한 JSON과 현재 검색·필터 결과에서 계산합니다.
+
+## 공식 도메인과 검색·공유 주소
+
+`CNAME`의 `fineinc.net`을 공식 도메인으로 사용합니다. 대표 URL은 `https://fineinc.net/`이며 canonical, Open Graph, Organization JSON-LD, 사이트맵에 같은 HTTPS 주소를 사용합니다. SNS 공유 이미지는 기존 `assets/fine-social-20261105.png`를 유지합니다. 검색 로봇 안내는 `https://fineinc.net/robots.txt`, 사이트맵은 `https://fineinc.net/sitemap.xml`에서 제공합니다.
+
+HTTP 요청의 HTTPS 자동 전환은 저장소 **Settings → Pages → Enforce HTTPS**에서 관리합니다. URL을 수정하는 PR만으로 이 운영 설정이 바뀌지는 않습니다. 운영 반영은 별도 승인 후 진행하고 [배포 점검표](DEPLOY_CHECKLIST.md)의 도메인·HTTPS·검색엔진 항목을 확인합니다.
 
 ## 파일과 공개 자료
 
